@@ -6,6 +6,6 @@ To display notifications in the tool use the LBSMainWindow's MessageNotify stati
 * _duration_: the duration in seconds of the message before it fades out and it's deleted.
 
 
-use example:
+Use example:
 
 `LBSMainWindow.MessageNotify("[ISI Lab] Warning: You don't have any layer selected.", LogType.Warning, 2);`
