@@ -4,12 +4,10 @@
 
 > ISILAB.LBS.{{ClassName}}
 ### Description 
-
-(what it does)
+{{what it does}}
 
 ### Tutorial
-
-(how to use it)
+{{How to use it}}
 
 ---
 #### Properties
@@ -19,3 +17,4 @@
 
 ---
 ### Related
+{{ List of other classes related to this}}
