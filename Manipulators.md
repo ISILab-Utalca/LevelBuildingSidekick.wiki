@@ -46,37 +46,37 @@ General use:
 
 Interior Layer:
 
-* _AddSchemaTile_: Adds a zone in an **interior layer**.
-* _RemoveSchemaTile_: Removes a zone tile from an **interior layer**.
+* _AddSchemaTile_: Adds a zone in the graph.
+* _RemoveSchemaTile_: Removes a zone tile from the graph.
 * 
-* _SetZoneConnection_: Adds a connection between two zones in an **interior layer**.
-* _RemoveAreaConnection_: Removes a zone connection in an **interior layer**.
+* _SetZoneConnection_: Adds a connection between two zones.
+* _RemoveAreaConnection_: Removes a zone connection.
 
-* _SetSchemaTileConnection_: Sets a connection between two zones in an **interior layer**.
-* _RemoveTileConnection_: Removes a zone connection from an **interior layer**.
+* _SetSchemaTileConnection_: Sets a connection between two zones.
+* _RemoveTileConnection_: Removes a zone connection.
 
 Exterior layer:
-* _AddEmptyTiles_: Adds an empty exterior tile in an **exterior layer** on the graph.
-* _RemoveTileExterior_: Removes a tile from an **exterior layer**.
+* _AddEmptyTiles_: Adds an empty exterior tile in the graph.
+* _RemoveTileExterior_: Removes a tile from the graph.
 
-* _SetExteriorTileConnection_: Sets the connection of two tiles in the **exterior layer**.
-* _RemoveConnection_: Removes an exterior connection in an **exterior layer**.
+* _SetExteriorTileConnection_: Sets the connection of two tiles in any of the cardinal directions.
+* _RemoveConnection_: Removes an exterior connection between two tiles.
 
 
-* _WaveFunctionCollapseManipulator_: Calls wave function collapse assistant to in an **exterior layer**.
+* _WaveFunctionCollapseManipulator_: Calls wave function collapse assistant to fill up empty tiles.
 
 Population Layer:
-* _AddPopulationTile_: Adds a **population tile** to the graph.
-* _RemovePopulationTile_: Removes a population tile in the **population layer**.
+* _AddPopulationTile_: Adds a tile to the graph.
+* _RemovePopulationTile_: Removes a tile from the graph.
 
-* _RotatePopulationTile_: Rotates a tile from a **population layer**.
+* _RotatePopulationTile_: Rotates a tile.
 
 Quest Layer:
-* _CreateQuestNode_: Creates a quest node in a **quest layer**.
-* _RemoveQuestNode_: Removes a quest node from a **quest layer**.
+* _CreateQuestNode_: Creates a quest node in the graph.
+* _RemoveQuestNode_: Removes a quest node from the graph.
 
-* _ConnectQuestNodes_: Connects two quest nodes in a **quest layer**.
-* _RemoveQuestConnection_: Removes a quest connection between two quest nodes in the **quest layer**.
+* _ConnectQuestNodes_: Connects two quest nodes, directional connection.
+* _RemoveQuestConnection_: Removes a quest connection between two quest nodes.
 
 Incomplete:
 * AddConnection: <code style="color : red">Unused</code>.
