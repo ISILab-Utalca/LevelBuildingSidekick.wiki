@@ -79,7 +79,7 @@ Quest Layer:
 * _RemoveQuestConnection_: Removes a quest connection between two quest nodes in the **quest layer**.
 
 
-* RemoveConnectionInArea: <code style="color : red">Unused</code>.
-* RemoveTile: <code style="color : red">Unused</code>.
-* SetQuestTargetArea: <code style="color : red">Unused</code>.
-* AddConnection: <code style="color : red">Unused</code>.
+RemoveConnectionInArea: <code style="color : red">Unused</code>.
+RemoveTile: <code style="color : red">Unused</code>.
+SetQuestTargetArea: <code style="color : red">Unused</code>.
+AddConnection: <code style="color : red">Unused</code>.
