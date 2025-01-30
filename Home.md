@@ -9,6 +9,6 @@ Welcome to the LevelBuildingSidekick wiki!\
 - [API-Documentation](API-Documentation.md)
 - [Notifications](Notifications.md)
 - [Demo](Demo.md)
-- [Manipulators](Manipulators.md)
+- [Manipulators](Manipulators)
 
 
