@@ -90,7 +90,7 @@ Quest Layer:
 
 
 who dunnit!
-* RemoveConnectionInArea: - no uses no clue what this thing does -
-* RemoveTile: - exists for sure -
-* SetQuestTargetArea: - exist, not used. why exist? -
-* AddConnection: Adds a connection between two zones of an **interior layer** - NO IT DOES NOT!
+* RemoveConnectionInArea: <code style="color : red">Unused</code>.
+* RemoveTile: <code style="color : red">Unused</code>.
+* SetQuestTargetArea: <code style="color : red">Unused</code>.
+* AddConnection: <code style="color : red">Unused</code>.
