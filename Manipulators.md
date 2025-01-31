@@ -33,8 +33,28 @@ Overwrite the functions:
 - <code style="color : teal">Vector2Int</code> **currentPosition**: position of the OnMouseMove event.
 - <code style="color : teal">Vector2Int</code> **endPosition**: position of the OnMouseUp event.
 #### Methods
+- <ins>**RegisterCallbacksOnTarget**</ins>:
+- <ins>**UnregisterCallbacksFromTarget**</ins>:
+- <ins>**UpdateFeedbackColor**</ins>:
+- <ins>**SetFeedback**</ins>:
+  - Arguments: <code style="color : teal">Feedback</code> feedback
+- <ins>**StartFeedback**</ins>:
+- <ins>**EndFeedback**</ins>:
+- <ins>**OnInternalMouseDown**</ins>:
+  - Arguments: <code style="color : teal">MouseDownEvent</code> e
+- <ins>**OnInternalMouseMoven**</ins>:
+  - Arguments: <code style="color : teal">MouseMoveEvent</code> e
+- <ins>**OnInternalMouseUp**</ins>:
+  - Arguments: <code style="color : teal">MouseUpEvent</code> e
 
-
+- _abstract_ <ins>**Init**</ins>:
+  - Arguments: <code style="color : teal">LBSLayer</code> layer, <code style="color : teal">object</code> provider
+- _virtual_ <ins>**OnMouseDown**</ins>:
+  - Arguments: <code style="color : teal">VisualElement</code> target, <code style="color : teal">Vector2Int</code> startPosition, <code style="color : teal">MouseDownEvent</code> e
+- _virtual_ <ins>**OnMouseMove**</ins>:
+  - Arguments: <code style="color : teal">VisualElement</code> target, <code style="color : teal">Vector2Int</code> movePosition, <code style="color : teal">MouseMoveEvent</code> e
+- _virtual_ <ins>**OnMouseUp**</ins>:
+  - Arguments: <code style="color : teal">VisualElement</code> target, <code style="color : teal">Vector2Int</code> endPosition, <code style="color : teal">MouseUpEvent</code> e
 ---
 ### Inheritors 
 
