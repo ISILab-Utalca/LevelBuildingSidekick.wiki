@@ -20,18 +20,18 @@ Create a child class, make sure it's functionalities suit the layer it'll be use
 - **OnTermination**: called at the end of the content generation process.
 
 #### Constructor
-- virtual <ins>**OnAttachLayer**</ins>:
+- <ins>**LBSAssistant**</ins>:
   - Arguments: <code style="color : teal">Texture2D</code> icon, <code style="color : teal">string</code> name
 
 
 #### Methods
-- virtual <ins>**OnAttachLayer**</ins>:
+- _virtual _<ins>**OnAttachLayer**</ins>:
   - Arguments: <code style="color : teal">LBSLayer</code> layer
-- virtual <ins>**DetachLayer**</ins>:
+- _virtual_<ins>**DetachLayer**</ins>:
   - Arguments: <code style="color : teal">LBSModule</code> layer <code style="color : red">Unused</code>
 - <ins>**GetRequiredModules**</ins>
-- abstract <ins>**Clone**</ins>
-- abstract <ins>**OnGUI**</ins>
+- _abstract _<ins>**Clone**</ins>
+- _abstract _<ins>**OnGUI**</ins>
 ---
 ### Inheritors 
 
