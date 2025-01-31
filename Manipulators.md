@@ -35,7 +35,7 @@ Overwrite the functions:
 - <ins>**RegisterCallbacksOnTarget**</ins>: Registers all the internal mouse events to the target element.
 - <ins>**UnregisterCallbacksFromTarget**</ins>: Unregisters all the internal mouse events to the target element
 - <ins>**UpdateFeedbackColor**</ins>: Updates the color of the feedback depending on the manipulator's function. Gets the feedback instance, uses blue for default functionality, and red for remove functionality.
-- <ins>**SetFeedback**</ins>: Sets the feedbkac instance.
+- <ins>**SetFeedback**</ins>: Sets the feedback instance.
   - Arguments: <code style="color : teal">[<ins>Feedback</ins>](Feedback.md)</code> feedback
 - <ins>**StartFeedback**</ins>: Starts the feedback for manipulation.
 - <ins>**UpdateFeedback**</ins>: Updates the feedback during manipulation.
