@@ -25,13 +25,13 @@ Create a child class, make sure it's functionalities suit the layer it'll be use
 
 
 #### Methods
-- _virtual _<ins>**OnAttachLayer**</ins>:
+- _virtual_ <ins>**OnAttachLayer**</ins>:
   - Arguments: <code style="color : teal">LBSLayer</code> layer
-- _virtual_<ins>**DetachLayer**</ins>:
+- _virtual_ <ins>**DetachLayer**</ins>:
   - Arguments: <code style="color : teal">LBSModule</code> layer <code style="color : red">Unused</code>
 - <ins>**GetRequiredModules**</ins>
-- _abstract _<ins>**Clone**</ins>
-- _abstract _<ins>**OnGUI**</ins>
+- _abstract_ <ins>**Clone**</ins>
+- _abstract_ <ins>**OnGUI**</ins>
 ---
 ### Inheritors 
 
