@@ -24,9 +24,9 @@ Overwrite the functions:
 
 ---
 #### Properties
- - <code style="color : teal">LBSLayer</code> Owner: it's the layer that owns(uses) the assistant. 
- - <code style="color : teal">Texture2D</code> Icon: icon that represents the assistant, meant to be displayed in the UI. 
- - <code style="color : teal">string</code> Name: name of the assistant. 
+ - <code style="color : teal">LBSLayer</code> **Owner**: points to the layer that uses the assistant. 
+ - <code style="color : teal">Texture2D</code> **Icon**: icon to display the assistant. 
+ - <code style="color : teal">string</code> **Name**: name of the assistant. 
 #### Methods
 
 
