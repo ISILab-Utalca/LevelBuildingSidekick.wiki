@@ -62,46 +62,46 @@ ManipulateTesselation: Class related to displaying to the user a selected area.
 
 
 General use:
-* _Select_: Selects a layer from the layer panel.
-* _ActOnRect_: Manipulator that draws a rectangle in an area, based on the mouse start and end position.
+* [<ins>Select</ins>](Select.md): Selects a layer from the layer panel.
+* [<ins>ActOnRect</ins>](ActOnRect.md): Manipulator that draws a rectangle in an area, based on the mouse start and end position.
 
 Interior Layer:
 
-* _AddSchemaTile_: Adds a zone in the graph.
-* _RemoveSchemaTile_: Removes a zone tile from the graph.
+* [<ins>AddSchemaTile</ins>](AddSchemaTile.md): Adds a zone in the graph.
+* [<ins>RemoveSchemaTile</ins>](RemoveSchemaTile.md): Removes a zone tile from the graph.
 * 
-* _SetZoneConnection_: Adds a connection between two zones.
-* _RemoveAreaConnection_: Removes a zone connection.
+* [<ins>SetZoneConnection</ins>](SetZoneConnection.md): Adds a connection between two zones.
+* [<ins>RemoveAreaConnection</ins>](RemoveAreaConnection.md): Removes a zone connection.
 
-* _SetSchemaTileConnection_: Sets a connection between two zones.
-* _RemoveTileConnection_: Removes a zone connection.
+* [<ins>SetSchemaTileConnection</ins>](SetSchemaTileConnection.md): Sets a connection between two zones.
+* [<ins>RemoveTileConnection</ins>](RemoveTileConnection.md): Removes a zone connection.
 
 Exterior layer:
-* _AddEmptyTiles_: Adds an empty exterior tile in the graph.
-* _RemoveTileExterior_: Removes a tile from the graph.
+* [<ins>AddEmptyTiles</ins>](AddEmptyTiles.md): Adds an empty exterior tile in the graph.
+* [<ins>RemoveTileExterior</ins>](RemoveTileExterior.md): Removes a tile from the graph.
 
-* _SetExteriorTileConnection_: Sets the connection of two tiles in any of the cardinal directions.
-* _RemoveConnection_: Removes an exterior connection between two tiles.
+* [<ins>SetExteriorTileConnection</ins>](SetExteriorTileConnection.md): Sets the connection of two tiles in any of the cardinal directions.
+* [<ins>RemoveConnection</ins>](RemoveConnection.md): Removes an exterior connection between two tiles.
 
 
-* _WaveFunctionCollapseManipulator_: Calls wave function collapse assistant to fill up empty tiles.
+* [<ins>WaveFunctionCollapseManipulator</ins>](WaveFunctionCollapseManipulator.md): Calls wave function collapse assistant to fill up empty tiles.
 
 Population Layer:
-* _AddPopulationTile_: Adds a tile to the graph.
-* _RemovePopulationTile_: Removes a tile from the graph.
+* [<ins>AddPopulationTile</ins>](AddPopulationTile.md): Adds a tile to the graph.
+* [<ins>RemovePopulationTile</ins>](RemovePopulationTile.md): Removes a tile from the graph.
 
-* _RotatePopulationTile_: Rotates a tile.
+* [<ins>RotatePopulationTile</ins>](RotatePopulationTile.md): Rotates a tile.
 
 Quest Layer:
-* _CreateQuestNode_: Creates a quest node in the graph.
-* _RemoveQuestNode_: Removes a quest node from the graph.
+* [<ins>CreateQuestNode</ins>](CreateQuestNode.md): Creates a quest node in the graph.
+* [<ins>RemoveQuestNode</ins>](RemoveQuestNode.md): Removes a quest node from the graph.
 
-* _ConnectQuestNodes_: Connects two quest nodes, directional connection.
-* _RemoveQuestConnection_: Removes a quest connection between two quest nodes.
+* [<ins>ConnectQuestNodes</ins>](ConnectQuestNodes.md): Connects two quest nodes, directional connection.
+* [<ins>RemoveQuestConnection</ins>](RemoveQuestConnection.md): Removes a quest connection between two quest nodes.
 
 Incomplete:
-* AddConnection: <code style="color : red">Unused</code>.
-* RemoveConnectionInArea: <code style="color : red">Unused</code>.
-* RemoveTile: <code style="color : red">Unused</code>.
-* SetQuestTargetArea: <code style="color : red">Unused</code>.
+* [<ins>AddConnection</ins>](AddConnection.md): <code style="color : red">Unused</code>.
+* [<ins>RemoveConnectionInArea</ins>](RemoveConnectionInArea.md): <code style="color : red">Unused</code>.
+* [<ins>RemoveTile</ins>](RemoveTile.md): <code style="color : red">Unused</code>.
+* [<ins>SetQuestTargetArea</ins>](SetQuestTargetArea.md): <code style="color : red">Unused</code>.
 
