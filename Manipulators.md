@@ -23,9 +23,8 @@ Overwrite the functions:
 - **OnMouseUp()**
 
 ---
-
----
  #### Properties
+- <code style="color : teal">[<ins>Feedback</ins>](Feedback.md))</code> **feedback**: meant to display the selected tile/area in the graph.
 - <code style="color : teal">bool</code> **isRightClick**: indicates if the triggering comes from right click(i.e use the remover of an adder manipulator).
 - <code style="color : teal">[<ins>LBSManipulator</ins>](Manipulators.md)</code> **adder**: reference to the adder from the remover manipulator.
 - <code style="color : teal">[<ins>LBSManipulator</ins>](Manipulators.md)</code> **remover**: reference to the remover from the adder manipulator.
@@ -33,18 +32,19 @@ Overwrite the functions:
 - <code style="color : teal">Vector2Int</code> **currentPosition**: position of the OnMouseMove event.
 - <code style="color : teal">Vector2Int</code> **endPosition**: position of the OnMouseUp event.
 #### Methods
-- <ins>**RegisterCallbacksOnTarget**</ins>:
-- <ins>**UnregisterCallbacksFromTarget**</ins>:
-- <ins>**UpdateFeedbackColor**</ins>:
-- <ins>**SetFeedback**</ins>:
+- <ins>**RegisterCallbacksOnTarget**</ins>: Registers all the internal mouse events to the target element.
+- <ins>**UnregisterCallbacksFromTarget**</ins>: Unregisters all the internal mouse events to the target element
+- <ins>**UpdateFeedbackColor**</ins>: Updates the color of the feedback depending on the manipulator's function. Gets the feedback instance, uses blue for default functionality, and red for remove functionality.
+- <ins>**SetFeedback**</ins>: Sets the feedbkac instance.
   - Arguments: <code style="color : teal">[<ins>Feedback</ins>](Feedback.md)</code> feedback
-- <ins>**StartFeedback**</ins>:
-- <ins>**EndFeedback**</ins>:
-- <ins>**OnInternalMouseDown**</ins>:
+- <ins>**StartFeedback**</ins>: Starts the feedback for manipulation.
+- <ins>**UpdateFeedback**</ins>: Updates the feedback during manipulation.
+- <ins>**EndFeedback**</ins>: Ends the feedback manipulation.
+- <ins>**OnInternalMouseDown**</ins>: Calls common functionality for MouseDownEventt, it sets startingPosition, calls StartFeedback, and checks if it's right click event(if so it calls the remover manipulator).
   - Arguments: <code style="color : teal">MouseDownEvent</code> e
-- <ins>**OnInternalMouseMoven**</ins>:
+- <ins>**OnInternalMouseMove**</ins>: Calls common functionality for the MouseMoveEvent, calls UpdateFeedback and it sets moveClickPosition.
   - Arguments: <code style="color : teal">MouseMoveEvent</code> e
-- <ins>**OnInternalMouseUp**</ins>:
+- <ins>**OnInternalMouseUp**</ins>: Calls common functionality for the MouseUpEvent, calls EndFeedback.
   - Arguments: <code style="color : teal">MouseUpEvent</code> e
 
 - _abstract_ <ins>**Init**</ins>:
