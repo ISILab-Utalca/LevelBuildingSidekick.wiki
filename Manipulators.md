@@ -69,7 +69,7 @@ Interior Layer:
 
 * [<ins>AddSchemaTile</ins>](AddSchemaTile.md): Adds a zone in the graph.
 * [<ins>RemoveSchemaTile</ins>](RemoveSchemaTile.md): Removes a zone tile from the graph.
-* 
+
 * [<ins>SetZoneConnection</ins>](SetZoneConnection.md): Adds a connection between two zones.
 * [<ins>RemoveAreaConnection</ins>](RemoveAreaConnection.md): Removes a zone connection.
 
