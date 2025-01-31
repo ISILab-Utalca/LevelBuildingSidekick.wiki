@@ -25,13 +25,13 @@ Create a child class, make sure it's functionalities suit the layer it'll be use
 
 
 #### Methods
-- _virtual_ <ins>**OnAttachLayer**</ins>:
+- _virtual_ <ins>**OnAttachLayer**</ins>: Assigns the parameter as the owner.
   - Arguments: <code style="color : teal">LBSLayer</code> layer
-- _virtual_ <ins>**DetachLayer**</ins>:
+- _virtual_ <ins>**DetachLayer**</ins>: Sets the owner property to null.
   - Arguments: <code style="color : teal">LBSModule</code> layer <code style="color : red">Unused</code>
-- <ins>**GetRequiredModules**</ins>
-- _abstract_ <ins>**Clone**</ins>
-- _abstract_ <ins>**OnGUI**</ins>
+- <ins>**GetRequiredModules**</ins> Gets all the [<ins>RequiredModuleAttributes</ins>](RequiredModuleAttributes.md) types for assistant's proper functionality.
+- _abstract_ <ins>**Clone**</ins>: Meant to get a clone of the assistant.
+- _abstract_ <ins>**OnGUI**</ins>: Called whenever the visual element meant to display the assistant's properties or functionalities must be updated.
 ---
 ### Inheritors 
 
