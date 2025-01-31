@@ -48,7 +48,7 @@ Overwrite the functions:
   - Arguments: <code style="color : teal">MouseUpEvent</code> e
 
 - _abstract_ <ins>**Init**</ins>:
-  - Arguments: <code style="color : teal">LBSLayer</code> layer, <code style="color : teal">object</code> provider
+  - Arguments: <code style="color : teal">[<ins>LBSLayer</ins>](LBSLayer.md)</code> layer, <code style="color : teal">object</code> provider
 - _virtual_ <ins>**OnMouseDown**</ins>:
   - Arguments: <code style="color : teal">VisualElement</code> target, <code style="color : teal">Vector2Int</code> startPosition, <code style="color : teal">MouseDownEvent</code> e
 - _virtual_ <ins>**OnMouseMove**</ins>:
