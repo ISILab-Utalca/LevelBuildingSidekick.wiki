@@ -27,8 +27,8 @@ Overwrite the functions:
 ---
  #### Properties
 - <code style="color : teal">bool</code> **isRightClick**: indicates if the triggering comes from right click(i.e use the remover of an adder manipulator).
-- <code style="color : teal">LBSManipulator</code> **adder**: reference to the adder from the remover manipulator.
-- <code style="color : teal">LBSManipulator</code> **remover**: reference to the remover from the adder manipulator.
+- <code style="color : teal">[<ins>LBSManipulator</ins>](Manipulators.md)</code> **adder**: reference to the adder from the remover manipulator.
+- <code style="color : teal">[<ins>LBSManipulator</ins>](Manipulators.md)</code> **remover**: reference to the remover from the adder manipulator.
 - <code style="color : teal">Vector2Int</code> **startPosition**: position of the OnMouseDown event.
 - <code style="color : teal">Vector2Int</code> **currentPosition**: position of the OnMouseMove event.
 - <code style="color : teal">Vector2Int</code> **endPosition**: position of the OnMouseUp event.
@@ -37,7 +37,7 @@ Overwrite the functions:
 - <ins>**UnregisterCallbacksFromTarget**</ins>:
 - <ins>**UpdateFeedbackColor**</ins>:
 - <ins>**SetFeedback**</ins>:
-  - Arguments: <code style="color : teal">Feedback</code> feedback
+  - Arguments: <code style="color : teal">[<ins>Feedback</ins>](Feedback.md)</code> feedback
 - <ins>**StartFeedback**</ins>:
 - <ins>**EndFeedback**</ins>:
 - <ins>**OnInternalMouseDown**</ins>:
@@ -58,7 +58,7 @@ Overwrite the functions:
 ---
 ### Inheritors 
 
-ManipulateTesselation: Class related to displaying to the user a selected area.
+[<ins>ManipulateTesselation</ins>](ManipulateTesselation.md): Class related to displaying to the user a selected area.
 
 
 General use:
