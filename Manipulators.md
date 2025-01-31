@@ -25,30 +25,13 @@ Overwrite the functions:
 ---
 
 ---
-#### Properties
-
-- **IsVisible**: When true, allows the layer to be drawn on the LBS window.
-
-- **IsBlocked** / **IsLocked**: <code style="color : red">Unused</code>.
-
-- **Parent**: Points to the <ins>**Level Data**</ins> object that stores all layers.
-
-- **ID**: The internal name of the layer.
-
-- **Name**: The external name of the layer. It can be modified by the user through the <ins>**Layer Data**</ins> panel.
-
-- **Modules**: Returns the list of [<ins>Modules</ins>](Modules.md) associated to the layer.
-
-- **Behaviours**: Returns the list of [<ins>Behaviours</ins>](Behaviours.md) associated to the layer.
-
-- **Assistants**: Returns the list of [<ins>Assistants</ins>](Assistants.md) associated to the layer.
-
-- **GeneratorRules**: Returns the list of [<ins>Generator Rules</ins>](Generator_Rules.md) associated to the layer.
-
-- **Settings** The [<ins>3D Generation Settings</ins>](3D_Generation_Settings.md) associated to the layer in order to be properly 3D generated.
-
-- **TileSize**: The scale (in X and Y coordinates) in which the layer's [<ins>Tiles</ins>](Tiles.md) are represented and generated.
-
+ #### Properties
+- <code style="color : teal">bool</code> **isRightClick**: indicates if the triggering comes from right click(i.e use the remover of an adder manipulator).
+-     <code style="color : teal">LBSManipulator</code> **adder**: reference to the adder from the remover manipulator.
+-     <code style="color : teal">LBSManipulator</code> **remover**: reference to the remover from the adder manipulator.
+-     <code style="color : teal">Vector2Int</code> **startPosition**: position of the OnMouseDown event.
+-     <code style="color : teal">Vector2Int</code> **currentPosition**: position of the OnMouseMove event.
+-     <code style="color : teal">Vector2Int</code> **endPosition**: position of the OnMouseUp event.
 #### Methods
 
 
