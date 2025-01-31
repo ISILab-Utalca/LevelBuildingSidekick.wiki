@@ -10,5 +10,6 @@ Welcome to the LevelBuildingSidekick wiki!\
 - [Notifications](Notifications.md)
 - [Demo](Demo.md)
 - [Manipulators](Manipulators)
-
+- [Assistants](Assistants)
+- [Layers](Layers)
 
