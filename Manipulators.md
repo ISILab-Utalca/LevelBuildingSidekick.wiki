@@ -23,15 +23,15 @@ Overwrite the functions:
 - **OnMouseUp()**
 
 ---
-### Properties
-    <code style="color : teal">bool</code> isRightClick: indicates if the triggering comes from right click(i.e use the remover of an adder manipulator).
-    <code style="color : teal">LBSManipulator</code> adder: reference to the adder from the remover manipulator.
-    <code style="color : teal">LBSManipulator</code> remover: reference to the remover from the adder manipulator.
-    <code style="color : teal">Vector2Int</code> startPosition: position of the OnMouseDown event.
-    <code style="color : teal">Vector2Int</code> currentPosition: position of the OnMouseMove event.
-    <code style="color : teal">Vector2Int</code> endPosition: position of the OnMouseUp event.
+#### Properties
+* <code style="color : teal">bool</code> **isRightClick**: indicates if the triggering comes from right click(i.e use the remover of an adder manipulator).
+*     <code style="color : teal">LBSManipulator</code> **adder**: reference to the adder from the remover manipulator.
+*     <code style="color : teal">LBSManipulator</code> **remover**: reference to the remover from the adder manipulator.
+*     <code style="color : teal">Vector2Int</code> **startPosition**: position of the OnMouseDown event.
+*     <code style="color : teal">Vector2Int</code> **currentPosition**: position of the OnMouseMove event.
+*     <code style="color : teal">Vector2Int</code> **endPosition**: position of the OnMouseUp event.
 
-### Methods
+#### Methods
 
 
 ---
