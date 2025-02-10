@@ -28,15 +28,6 @@ The assistant makes use of the _Wave Function Collapse_ algorithm to generate co
 
 - <code style="color : teal">List<Vector2int\></code> **Directions**: gets the edges of a position, from the Static Class [<ins>Directions.Bidimensional</ins>](Directions.Bidimensional.md).
 
-#### Events
- - **OnTileSizeChange**: Mainly used to modify teselation size for tiles in graphical objects; This ensures the layer will be properly drawn.
- 
- - **OnAddModule**: Triggers when a module is added through the <ins>**AddModule**</ins> method.
-
- - **OnReplaceModule**: Triggers when a module is replaced through the <ins>**ReplaceModule**</ins> method.
-
-  - **OnRemoveModule**: Triggers when a module is removed through the <ins>**RemoveModule**</ins> method.
-
 #### Constructors
 
 its constructor calls the OnGUI().
