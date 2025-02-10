@@ -35,7 +35,7 @@ Create a child class, make sure it's functionalities suit the layer it'll be use
 ---
 ### Inheritors 
 
-- [<ins>AssitantMapElite</ins>](AssistantMapElite.md)
-- [<ins>AssitantWFC</ins>](AssistantWFC.md)
+- [<ins>AssistantMapElite</ins>](AssistantMapElite.md)
+- [<ins>AssistantWFC</ins>](AssistantWFC.md)
 - [<ins>GrammarAssistant</ins>](GrammarAssistant.md)
 - [<ins>HillClimbingAssistant</ins>](HillClimbingAssistant.md)
