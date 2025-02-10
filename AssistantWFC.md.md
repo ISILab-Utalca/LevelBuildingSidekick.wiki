@@ -74,3 +74,7 @@ Executes the algorithm (WFC), to collapse all the tiles in the Positions list, i
   - Arguments: <code style="color : teal">object</code> obj
 
   Returns wether the current instance is the same as the argument instance.
+
+- <ins>**GetHashCode**</ins>:
+
+Unused. Must be in the code in order to rewrite <ins>Equals</ins>, but returns the object's individual hash code as an int.
