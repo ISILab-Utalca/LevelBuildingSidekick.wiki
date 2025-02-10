@@ -11,7 +11,7 @@ The assistant makes use of the _Wave Function Collapse_ algorithm to generate co
 2. Select the exterior layer.
 3. Create empty tiles in the graph.
 4. in the toolbox select Wave Function Collapse button.
-<img width="45" alt="image" src="https://github.com/user-attachments/assets/5cfadb3e-04ba-4e68-994d-338d3cba2eca" />
+> <img width="45" alt="image" src="https://github.com/user-attachments/assets/5cfadb3e-04ba-4e68-994d-338d3cba2eca" />
 5. Select an area of tiles within the graph.
 
 ---
