@@ -2,7 +2,7 @@
 
 ### Namespace
 
-> ISILAB.LBS.Components.LBSLayer
+> ISILab.LBS.Components.LBSLayer
 ### Description 
 Information for levels created through the Level Building Sidekick are handled primarily through a layer system. Layers help separate and categorize different aspects of the designed levels, providing the user with tools and a visual representation appropriate for all of its different types.
 
@@ -57,11 +57,11 @@ By selecting any of the layers, the variety of tools for use will change dependi
 
 #### Constructors
 
-Two different constructors exist for the creation of layer objects:
+Two different constructors exist for the creation of Layer objects:
 - The first one requires no arguments. It initializes all variables as defaults and creates a new Module list.
 - The second one requires initialization of all variables on the layer manually. This constructor is reserved for the usage of the <ins>**Clone()**</ins> method.
 
-#### Methods
+### Methods
 
 - <ins>**ReplaceModule**</ins>:
   - Arguments: <code style="color : teal">LBSModule</code> oldModule, <code style="color : teal">LBSModule</code> newModule
