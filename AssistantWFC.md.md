@@ -77,4 +77,6 @@ Executes the algorithm (WFC), to collapse all the tiles in the Positions list, i
 
 - <ins>**GetHashCode**</ins>:
 
-Unused. Must be in the code in order to rewrite <ins>Equals</ins>, but returns the object's individual hash code as an int.
+  Unused. Must be in the code in order to rewrite <ins>Equals</ins>, but returns the object's individual hash code as an int.
+
+
