@@ -24,7 +24,7 @@ Overwrite the functions:
 
 ---
  #### Properties
-- <code style="color : teal">[<ins>Feedback</ins>](Feedback.md))</code> **feedback**: meant to display the selected tile/area in the graph.
+- <code style="color : teal">[<ins>Feedback</ins>](Feedback.md)</code> **feedback**: meant to display the selected tile/area in the graph.
 - <code style="color : teal">bool</code> **isRightClick**: indicates if the triggering comes from right click(i.e use the remover of an adder manipulator).
 - <code style="color : teal">[<ins>LBSManipulator</ins>](Manipulators.md)</code> **adder**: reference to the adder from the remover manipulator.
 - <code style="color : teal">[<ins>LBSManipulator</ins>](Manipulators.md)</code> **remover**: reference to the remover from the adder manipulator.
