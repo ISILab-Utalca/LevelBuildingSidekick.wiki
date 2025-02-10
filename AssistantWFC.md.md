@@ -40,9 +40,9 @@ its constructor calls the OnGUI().
 Executes the algorithm (WFC), to collapse all the tiles in the Positions list, it sets the tile value according to the instance's targetBundleRef.
 
 - <ins>**GetTileToCalc**</ins>:
-  - Arguments: <code style="color : teal">List<Vector2Int></code> **positions**, 
-<code style="color : teal">TileMapModule</code> **map**, 
-<code style="color : teal">ConnectedTileMapModule</code> *connected**
+  - Arguments: <code style="color : teal">List<Vector2Int></code> positions, 
+<code style="color : teal">TileMapModule</code> map, 
+<code style="color : teal">ConnectedTileMapModule</code> connected
 
   Returns a list of LBSTiles, corresponding to the positions under the graph area selected by the user.
 
