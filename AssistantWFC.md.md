@@ -16,7 +16,7 @@ The assistant makes use of the _Wave Function Collapse_ algorithm to generate co
 
 ---
 #### Properties
-- <code style="color : teal">bool</code> **overrideValues** : <code style="color : indicates if the previous connection on a given position should be cleared.
+- <code style="color : teal">bool</code> **overrideValues** :indicates if the previous connection on a given position should be cleared.
 
 - <code style="color : teal">[<ins>Bundle</ins>](Bundle.md)</code> **targetBundleRef**: reference to the bundle that contains all the content that's used in the WFC algorithm. i.e it contains all the possible states a tile may have and it's conditions to be collapsed.
 
